@@ -1,0 +1,18 @@
+{
+  "source": "cfd-lecture/notebooks/lecture_05.py",
+  "source_sha256": "b0800114e6bf9702cdaced941939a12dada111cf46b837f3f9e9485b88f553a6",
+  "assets": {
+    "cl-sod-schlieren-dark.mp4": "0504b3f3a3cd0aece2b567f2b7bd9d0ee95e8cf87798b76f64ebd57d13b9a822",
+    "cl-smooth-spacing-dark.svg": "f82dfc7a24f4fdfac21e22fea1420bbdc255409ed1b7077c3049d08104af7c95",
+    "cl-riemann-data-dark.svg": "d536e256dce2a031966df84fa9cca8ba2cebe3aeeaefce5a6a131c4f71f2e5aa",
+    "cl-characteristics-dark.svg": "511eff6153cad9c706993d8eeb26a56fd183095a633ffb7accabb91e6c232f8c",
+    "cl-naive-shock-dark.mp4": "d93643f18bd4bcb954a1a32ae44c0c10f09c71fb7b7561edda2793e8b4420ba3",
+    "cl-balance-dark.svg": "d2644644028e506908f862622fb210d48cdc26ab4f9312ccddef842e82529ac9",
+    "cl-godunov-shock-dark.svg": "e38e2b3b852a9a5a2877ddf5853c72232e9229fa95c0bb7eb11838fb776fe9cb",
+    "cl-godunov-rarefaction-dark.svg": "fc4d41ef364756365250648ded9a857ff224e5785e5a857553a45cba2a1c4480",
+    "cl-burgers-dark.mp4": "f0fd233401f721497aca5e9197c2b399627ee3a37db5457f5c03b91a27661b89",
+    "cl-sod-waves-dark.svg": "eedf8bf8df262de5ff5ab7ebe9f09004c67c427e11a7d562721d82231f0a25da",
+    "cl-sod-profiles-dark.svg": "ee16cbf688a127f2137be956adb2faeeef81dc93861a822b10f52baece506b3c",
+    "cl-sod-dark.mp4": "ebe5349389aa6d282fe87214b1c65ba9ae1b8ce451f9656c37a3ff16691c240e"
+  }
+}

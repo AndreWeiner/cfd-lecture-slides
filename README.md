@@ -50,3 +50,7 @@ Open `consistency_stability_convergence.html` for **Consistency, stability, and 
 Safari can report zero decoded frames while playback is advancing. The player now checks time progress, coalesces pending checks, and permits only one recovery reload per video element. A rejected recovery play request restores native controls. Autoplay and looping settings are preserved. Run `node tests/mobile-media-recovery.mjs` to check recovery behavior. Rebuild the player after changing the helper (`npm run build:runtime && npm run build` for CFD; `npm run build` for ML). The ML Lecture 2 vendored player in `public/libs/reveal/6.0.2/reveal.js` must also be refreshed from `dist/reveal.js`.
 
 Course videos use `preload="auto"` with lazy `data-src` sources. Reveal loads nearby slides (desktop view distance 3, mobile 2); distant sources remain unset. The `data-lazy-loaded` video marker also lets Reveal release child sources when a slide leaves that range. Browsers control actual buffering and may retain cached data.
+
+## Lecture 5 structure
+
+Open `conservation_laws.html` for **Finite difference methods for conservation laws**. Six topic groups contain handwriting canvases, eight manuscript sketches, and four animations. The final review contains ten flashcards. Asset provenance is recorded in `public/media/cl-slide-assets.json`.
