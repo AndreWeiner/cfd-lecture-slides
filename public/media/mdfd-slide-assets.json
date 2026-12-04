@@ -1,0 +1,13 @@
+{
+  "source": "cfd-lecture/notebooks/lecture_06.qmd",
+  "source_sha256": "3381f7d6ef8303b68b3c274a885290c72afcbbc8e2bc71c20de324f8db83f4d7",
+  "assets": {
+    "mdfd-uniform-grid-dark.svg": "36ade757579896db2b67e1e789005cddf18932ce36c48da0d2cdf322bd5934cf",
+    "mdfd-corner-flow-dark.svg": "6e9dcf9d15fff3675659791d38f2eb6ab85f45802b8b9478eb001453615044c0",
+    "mdfd-boundaries-dark.svg": "9959d1ef83d0b195fd57767d5c1e0c1bf289dc6700366afcb17ff554a877dfdc",
+    "mdfd-global-indices-dark.svg": "40e0fabd5eb22c42756780db93d1053eb4a87797309486025899c0ceb1742bbc",
+    "mdfd-solution-dark.webm": "1642dac5524cbad14171aabbcb480cb277be979cb5424268d6c32f17bf887a8e",
+    "mdfd-solution-fine-dark.webm": "b527d395b5752c5c8ef91adc109fe5c5befe2316ab1a294a926e8c07e999f992",
+    "mdfd-midheight-dark.svg": "937ac750bacbb1d44eccbcc0b31fbdd0ac389abfffe4febf804ace0233111dd9"
+  }
+}
